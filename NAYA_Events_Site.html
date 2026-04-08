@@ -2,29 +2,52 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Your optimized description for better SEO">
-    <meta name="keywords" content="SEO, WhatsApp, payment methods">
-    <meta property="og:title" content="Your Title Here">
-    <meta property="og:description" content="Your Open Graph Description Here">
-    <meta property="og:image" content="URL_to_image_here">
-    <meta property="og:url" content="https://yourwebsite.com">
+    <meta name="description" content="A comprehensive site for booking events with WhatsApp integration and various payment methods.">
+    <meta property="og:title" content="Event Booking Site">
+    <meta property="og:description" content="Book your events easily with WhatsApp and pay using multiple methods!">
+    <meta property="og:image" content="image_url_here">
+    <meta property="og:url" content="site_url_here">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Your Title Here">
-    <meta name="twitter:description" content="Your Twitter Description Here">
-    <script defer src="path_to_your_script.js"></script>
-    <title>Your Page Title Here</title>
+    <meta name="twitter:title" content="Event Booking Site">
+    <meta name="twitter:description" content="Book your events easily with WhatsApp and pay using multiple methods!">
+    
+    <title>Event Booking Site</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Contact Us</h1>
-    <form action="https://api.whatsapp.com/send?phone=YOUR_WHATSAPP_NUMBER&text=YourMessageHere" method="get">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required>
-        <label for="message">Message:</label>
-        <textarea id="message" name="message" required></textarea>
-        <button type="submit">Send via WhatsApp</button>
-    </form>
-    <h2>Payment Methods</h2>
-    <p>Optimized payment methods text goes here.</p>
+    <header>
+        <h1>Welcome to the Event Booking Site</h1>
+    </header>
+    <section>
+        <h2>Reservation Form</h2>
+        <p>Use the form below to reserve your event. For WhatsApp inquiries, simply click the button!<p>
+        <div>
+            <strong>Instructions:</strong> Modify YOUR_WHATSAPP_NUMBER in the code below to your actual WhatsApp number.
+        </div>
+        <form action="https://api.whatsapp.com/send?phone=YOUR_WHATSAPP_NUMBER" method="GET">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="event">Event:</label>
+            <input type="text" id="event" name="event" required><br>
+            <input type="submit" value="Reserve Now" >
+        </form>
+    </section>
+    <section>
+        <h2>Payment Methods</h2>
+        <div>
+            <img src="wave_badge_url_here" alt="Pay with Wave">
+            <img src="orange_money_badge_url_here" alt="Pay with Orange Money">
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 Event Booking Site. All rights reserved.</p>
+    </footer>
+    <script>
+        // Performance optimizations such as deferred loading and reduced JavaScript execution
+    </script>
 </body>
 </html>
